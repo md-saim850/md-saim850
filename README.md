@@ -1,7 +1,7 @@
 <div align="center">
   
 <p align="center">
-  <img src="assets/git-hub-banner.jpeg" width="100%" alt="GitHub Banner" />
+  <img src="assets/Gemini_Generated_Image_g34i6bg34i6bg34i.jpeg" width="100%" alt="GitHub Banner" />
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Sans&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;React+%7C+Next.js+Developer;Node.js+%7C+Express.js+Developer;Django+%7C+DRF+Developer;C%2B%2B+%7C+DSA+Problem+Solver;Always+Learning+New+Technologies" alt="Typing SVG" />
@@ -12,9 +12,9 @@
 
 ## 👨‍💻 About Me
 
-I’m a **Full-Stack Web Developer** passionate about building modern, scalable web applications and well-structured REST APIs. I enjoy turning ideas into practical, user-friendly applications while continuously improving my backend engineering and problem-solving skills.
+I’m a **Full-Stack Developer** passionate about building modern, scalable web applications and well-structured REST APIs. I enjoy turning ideas into practical, user-friendly applications while continuously improving my backend engineering and problem-solving skills.
 
-* 💻 **Full-Stack Web Developer** focused on modern web technologies
+* 💻 **Full-Stack Developer** focused on modern web technologies
 * ⚙️ Currently focusing on **Node.js & Express.js** for backend development
 * 🔙 Interested in **Backend Engineering, API Design & System Architecture**
 * 🌐 Experienced with **React & Next.js** for building responsive frontends
@@ -89,7 +89,7 @@ Problem Solving █████████████░░░░░░░   D
 
 ```javascript
 const mdSaim = {
-    role: "Full-Stack Web Developer",
+    role: "Full-Stack Developer",
 
     frontend: [
         "HTML",
